@@ -4,7 +4,7 @@ import sys
 import h5py
 import numpy as np
 
-USO = 'Uso: python convertir_hdf5.py archivo.hdf5 carpeta_salida'
+
 
 def escribir(ruta, matriz):
     matriz = np.ascontiguousarray(matriz)
@@ -14,7 +14,6 @@ def escribir(ruta, matriz):
 
 def main():
     if len(sys.argv) != 3:
-        print(USO)
         sys.exit(1)
     origen, salida = sys.argv[1], sys.argv[2]
     os.makedirs(salida, exist_ok=True)
