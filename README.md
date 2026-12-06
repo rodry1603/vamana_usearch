@@ -1,39 +1,4 @@
-# USearch con Vamana: búsqueda adaptativa, α adaptativo y poda diferida
-
-Proyecto del curso de Estructuras de Datos Avanzadas — Rodrigo Gomez San Roman.
-
-Versión de [USearch](https://github.com/unum-cloud/usearch) (Unum Cloud) en la que el índice HNSW se reemplazó por **Vamana**, el grafo de una sola capa de DiskANN. Se mantiene la misma API de USearch (`index_dense_t`: `make`, `reserve`, `add`, `search`, `remove`, `contains`, `count`, `get`, `save`, `load`...) y se agregan tres mejoras que no usan preprocesamiento:
-
-| Mejora | Qué hace | Ayuda a |
-|---|---|---|
-| **A** | Búsqueda con parada adaptativa por distancia | búsqueda (recall por unidad de trabajo) |
-| **B** | α de poda elegido para cada nodo | calidad del grafo |
-| **C** | Poda diferida de las aristas inversas | construcción |
-
-## Estructura
-
-```
-├── USearch_Vamana/
-│   ├── include/usearch/
-│   │   ├── index_dense.hpp    index_dense_t implementado con Vamana (misma API que USearch)
-│   │   └── index_vamana.hpp   motor de Vamana con las mejoras A, B y C
-│   └── cpp/
-│       ├── bench_eda.cpp      benchmark: recall, tiempo de consulta, distancias, construcción
-│       └── test_eda.cpp       prueba de las funciones de USearch (19 pruebas)
-├── Vamana/
-│   ├── compilar.bat           compila USearch_Vamana
-│   ├── probar_funciones.bat   corre test_eda
-│   ├── prueba_dataset.cpp     prueba las funciones de USearch con un dataset real
-│   ├── buscar_punto.cpp       busca puntos elegidos y los compara con la respuesta exacta
-│   ├── convertir_hdf5.py      convierte un dataset .hdf5 de ann-benchmarks a .bin
-│   └── graficar.py            gráficos y tabla a partir de los CSV de bench_eda
-└── Datasets/                  aquí van los datasets (no se suben al repositorio)
-```
-
-## Requisitos
-
-- CMake 3.11 o superior y un compilador de C++17: Visual Studio 2019+ o MinGW (g++).
-- Python 3 con `numpy`, `h5py` y `matplotlib` (`pip install numpy h5py matplotlib`).
+# USearch con Vamana
 
 ## 1. Datasets
 
