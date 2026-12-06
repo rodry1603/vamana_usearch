@@ -1,0 +1,14 @@
+build/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.bin
+*.hdf5
+*.csv
+*.usearch
+
+Datasets/*
+!Datasets/README.md
+
+__pycache__/
