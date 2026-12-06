@@ -8,7 +8,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-USO = 'Uso: python graficar.py resultados_hnsw.csv resultados_vamana.csv [carpeta_salida]'
+
 
 OBJETIVOS = (0.90, 0.95, 0.99, 0.995)
 
@@ -50,7 +50,6 @@ def main():
     rutas = [a for a in args if a.lower().endswith(".csv")]
     otros = [a for a in args if not a.lower().endswith(".csv")]
     if not rutas:
-        print(USO)
         sys.exit(1)
     salida = otros[0] if otros else "."
     os.makedirs(salida, exist_ok=True)
