@@ -2,11 +2,13 @@
 
 ## 1. Datasets
 
-Los datasets no se incluyen por su tamaño. Ver [`Datasets/README.md`](Datasets/README.md). En resumen:
+Los datasets no se suben al repositorio porque pesan cientos de MB (GitHub no acepta archivos de más de 100 MB).
+
+Guarda los `.hdf5` y conviértelos al formato que leen los programas en C++
 
 ```
 python Vamana\convertir_hdf5.py Datasets\sift-128-euclidean.hdf5 Datasets\sift
-python Vamana\convertir_hdf5.py Datasets\nytimes-256-angular.hdf5 Datasets\nytimes
+
 ```
 
 ## 2. Compilar
