@@ -26,8 +26,6 @@ cmake --build USearch_Vamana\build --config Release
 .\USearch_Vamana\build\test_eda.exe
 ```
 
-Corre 19 pruebas: `make`, `reserve`, `add` desde varios hilos, claves repetidas, `contains`, `count`, `get`, búsqueda exacta y aproximada, `change_expansion_search`, `dump_to`, búsqueda desde varios hilos, `add` después de buscar, `remove`, `memory_usage`, `save` y `make(ruta)`.
-
 ## 4. Benchmark
 
 ```
