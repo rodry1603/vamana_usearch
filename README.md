@@ -99,28 +99,9 @@ g++ -std=c++17 -O3 -march=native -pthread -D__USE_MINGW_ANSI_STDIO=1 -I USearch_
 g++ -std=c++17 -O3 -march=native -pthread -D__USE_MINGW_ANSI_STDIO=1 -I USearch_Vamana\include Vamana\buscar_punto.cpp -o buscar_punto.exe
 ```
 
-Con Visual Studio: `cl /std:c++17 /O2 /EHsc /utf-8 /bigobj /I USearch_Vamana\include Vamana\buscar_punto.cpp`.
+
 
  Programa | Uso 
 
  `prueba_dataset.exe Datasets\nytimes 100000 100` | prueba todas las funciones de USearch con 100 000 vectores reales y 100 consultas |
  `buscar_punto.exe Datasets\sift k=10 ef=64 indice=sift_vamana.bin` | arma el índice (o lo carga si el archivo existe) y luego permite escribir `test 5`, `train 123`, `k 20`, `ef 256` o `salir` 
-
-## Uso desde código propio
-
-```cpp
-#include <usearch/index_dense.hpp>
-using namespace unum::usearch;
-
-int main() {
-    metric_punned_t metrica(128, metric_kind_t::l2sq_k, scalar_kind_t::f32_k);
-    index_dense_t index = index_dense_t::make(metrica);
-    index.reserve(1000);
-    float vector[128] = {0};
-    index.add(42, vector);
-    auto resultado = index.search(vector, 10);
-    return resultado[0].member.key == 42 ? 0 : 1;
-}
-```
-
-En esta versión, `add` solo guarda los vectores y el grafo se construye en la primera búsqueda (o con `index.build()`); las inserciones posteriores se agregan de forma incremental.
