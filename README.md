@@ -20,7 +20,7 @@ cmake -S USearch_Vamana -B USearch_Vamana\build -DCMAKE_BUILD_TYPE=Release -DUSE
 cmake --build USearch_Vamana\build --config Release
 ```
 
-O bien, desde `Vamana\`: `compilar.bat` (Visual Studio) o `compilar.bat mingw`.
+
 
 ## 3. Probar las funciones de USearch
 
