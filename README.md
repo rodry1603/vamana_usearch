@@ -2,8 +2,6 @@
 
 ## 1. Datasets
 
-Los datasets no se suben al repositorio porque pesan cientos de MB (GitHub no acepta archivos de más de 100 MB).
-
 Guarda los `.hdf5` y conviértelos al formato que leen los programas en C++
 
 ```
