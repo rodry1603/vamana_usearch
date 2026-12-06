@@ -101,10 +101,10 @@ g++ -std=c++17 -O3 -march=native -pthread -D__USE_MINGW_ANSI_STDIO=1 -I USearch_
 
 Con Visual Studio: `cl /std:c++17 /O2 /EHsc /utf-8 /bigobj /I USearch_Vamana\include Vamana\buscar_punto.cpp`.
 
-| Programa | Uso |
-|---|---|
-| `prueba_dataset.exe Datasets\nytimes 100000 100` | prueba todas las funciones de USearch con 100 000 vectores reales y 100 consultas |
-| `buscar_punto.exe Datasets\sift k=10 ef=64 indice=sift_vamana.bin` | arma el índice (o lo carga si el archivo existe) y luego permite escribir `test 5`, `train 123`, `k 20`, `ef 256` o `salir` |
+ Programa | Uso 
+
+ `prueba_dataset.exe Datasets\nytimes 100000 100` | prueba todas las funciones de USearch con 100 000 vectores reales y 100 consultas |
+ `buscar_punto.exe Datasets\sift k=10 ef=64 indice=sift_vamana.bin` | arma el índice (o lo carga si el archivo existe) y luego permite escribir `test 5`, `train 123`, `k 20`, `ef 256` o `salir` 
 
 ## Uso desde código propio
 
