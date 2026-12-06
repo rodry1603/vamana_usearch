@@ -40,20 +40,20 @@ python Vamana\graficar.py vamana_mejoras.csv vamana_sin_mejoras.csv graficos
 
 El programa construye el índice y muestra el tiempo de construcción, el recall@k, las consultas por segundo y las distancias calculadas por consulta.
 
-| Opción | Significado | Por defecto |
-|---|---|---|
-| `k` | vecinos por consulta (recall@k) | 10 |
-| `n`, `q` | usar solo `n` vectores / `q` consultas | todos |
-| `threads` | hilos para construir (las consultas se miden en 1 hilo) | todos |
-| `c` | connectivity: grado máximo R = 2c | 32 |
-| `efc` | L de construcción | 128 |
-| `ef` | valores de L de búsqueda a probar | 10,16,...,256 |
-| `mejoras` | 0 = Vamana sin mejoras, 1 = con A, B y C | 1 |
-| `alpha` | α de la segunda pasada | 1.1 |
-| `aalpha`, `amin`, `amax`, `astep`, `afill` | mejora B | 1, 1.0, 1.6, 0.05, 0.75 |
-| `lazy`, `cache`, `slack` | mejora C | 1, 1, 1.3 |
-| `adaptive`, `gamma` | mejora A y valores de γ a probar | 1, 0...0.12 |
-| `csv`, `tag` | archivo de salida y etiqueta | |
+| Opción | Significado |
+|---|---|
+| `k` | vecinos por consulta (recall@k) | 
+| `n`, `q` | usar solo `n` vectores / `q` consultas |
+| `threads` | hilos para construir (las consultas se miden en 1 hilo) |
+| `c` | connectivity: grado máximo R = 2c |
+| `efc` | L de construcción |
+| `ef` | valores de L de búsqueda a probar | 
+| `mejoras` | 0 = Vamana sin mejoras, 1 = con A, B y C | 
+| `alpha` | α de la segunda pasada | 
+| `aalpha`, `amin`, `amax`, `astep`, `afill` | mejora B | 
+| `lazy`, `cache`, `slack` | mejora C | 
+| `adaptive`, `gamma` | mejora A y valores de γ a probar |
+| `csv`, `tag` | archivo de salida y etiqueta | 
 
 Antes de volver a correr un experimento con el mismo `csv`, borra el archivo: los resultados se agregan al final.
 
